@@ -52,6 +52,14 @@ FinanceFlow Android is a feature-rich personal finance management application th
 - **Biometric Authentication**: Use fingerprint or face recognition for quick access
 - **Local-Only Storage**: Your financial data never leaves your device
 
+## 📸 Screenshots
+
+<div align="center">
+
+![FinanceFlow Android Screenshots](./FinanceFlowAndroid.png)
+
+</div>
+
 ## 🏗️ Architecture
 
 This project follows the **MVVM (Model-View-ViewModel)** architecture pattern:
@@ -213,4 +221,6 @@ Project Link: [https://github.com/rafaelmukhametov/FinanceFlowAndroid](https://g
 Made with ❤️ using Kotlin and Jetpack Compose
 
 </div>
+
+
 
